@@ -1,0 +1,3 @@
+#!/home/controls_copy/f1tenth-stuff/f1tenth_gym/f110GymEnv/bin/python3
+from numba.pycc import main
+main()
